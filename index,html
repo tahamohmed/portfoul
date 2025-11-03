@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar">
+<dir="rtl">
+<head>
+    <meta charset="UTF-8">
+<title>
+       موقع  الحيوانات الاليفه
+</title>
+ <style>
+  body {
+        font-family: 
+        "cairo", sans-serif;
+        background: #f9f9f9;
+        text-align:center;
+  } 
+
+h1 {
+    background: #4CAF50;
+    color:white; padding:15px; margin:0;
+}
+
+.container {
+            padding:20px;
+}
+
+.pet-card {
+    display:inline-block; width:240px;
+    background: #fff;margin:10px;
+    border-radius:8px;
+    box-shadow:0 0 6px
+    rgba(0,0,0,0,1);
+}
+
+.pet-card img{
+    width:100%; border-radius: 8px 8px 0 0;
+}
+
+.pet-card p {
+    padding:10px; margin:0; 
+}
+
+form {
+    margin-top:20px;
+}
+
+input,select,button
+
+{
+    padding:8px; margin:5px;
+}
+
+</style>
+</head>
+<body>
+    <h1>
+        موقع الحيوانات الاليفه
+    </h1>
+
+    <div class="container"></div>
+    <h2>( اضافة حيوان واجهة فقط)</h2>
+
+   <form method="post"
+    action="/abb">
+
+    <input type="text" 
+     name="name"
+     placeholder="اسم الحيوان" required>
+     <select name="type">
+     <option>قطة </option> 
+     <option> كلب</option>
+     <option>ارنب </option>
+     <option>طائر </option>
+     </select>
+    <butt0n type="submit">قطة كلب ارنب طائراضافة➕ </butt0n>
+     </form>
+    
+     <h2>   للحيوانات  (عرض تجريبي )   </h2>
+     <div class="pet-card">
+<img src="668.jpg"alt="قطة">
+ <p> 
+     🐱قطة-هادئةومناسبة للشقق
+ </p>
+     </div>
+
+     <div class="pet-card">
+        <img src="9125b2f2-11c1-49be-a9b4-c7e1347384b0.webp"alt="كلب">
+        <p>
+            🐶كلب -وفي ويحتاج مساحة
+        </p>
+     </div>
+</body>
+</html>
